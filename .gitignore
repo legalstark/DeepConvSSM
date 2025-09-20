@@ -1,0 +1,9 @@
+# 忽略大文件
+*.npy
+*.pkl
+*.h5
+*.bin
+*.dat
+
+# 忽略特定的大文件
+Dataset/skoda/skoda_right_78_39/train_data.npy
